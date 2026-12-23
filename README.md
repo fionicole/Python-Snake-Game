@@ -5,9 +5,7 @@ A classic Snake Game built with Python, featuring a graphical interface, keyboar
 This project was developed as a school programming project and demonstrates fundamental Python programming concepts through an interactive desktop game.
 
 ## 🎮 Game Preview
-
-*Screenshot coming soon.*
-
+![Python Snake Game](https://github.com/user-attachments/assets/112b6b4a-0d7f-476d-a293-77b277dfa8e5)
 ## ✨ Features
 
 - **Keyboard Controls:** Move the snake using the arrow keys.
